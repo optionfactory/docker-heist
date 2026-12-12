@@ -2,11 +2,11 @@ use std::collections::HashMap;
 
 use dockersock::Socket;
 
-//pinned to optionfactory/sloth:256
+//pinned to optionfactory/sloth:263
 const SLOTH_IMAGE: &str =
-    "optionfactory/sloth:256@sha256:0bea793da051aa70e5cb17c480b50271925b6a9ec7ce42959d552a39b9a158df";
+    "optionfactory/sloth:263@sha256:49ae62462ad6b849ff646024959919605d976517b83962694ff0725f0dfdce11";
 const SLOTH_IMAGE_ENCODED: &str =
-    "optionfactory%2Fsloth%3A256%40sha256%3A0bea793da051aa70e5cb17c480b50271925b6a9ec7ce42959d552a39b9a158df";
+    "optionfactory%2Fsloth%3A263%40sha256%3A49ae62462ad6b849ff646024959919605d976517b83962694ff0725f0dfdce11";
 
 #[derive(serde::Serialize)]
 struct HostConfig {
